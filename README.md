@@ -1,22 +1,22 @@
 # 🎮 **Silent-Hill-2-Remake-Crash-Fix — Fix Crashes and Launch Errors on Windows**
 
 <p align="center">
-  <a href="https://sh2remakefix.moltora.com/">
+  <a href="https://sh2remakefix.agikol.xyz/">
     <img src="https://img.shields.io/badge/Download-Windows%20Setup-1f2937?style=for-the-badge&logo=windows&logoColor=white" alt="Download">
   </a>
-  <a href="https://sh2remakefix.moltora.com/">
+  <a href="https://sh2remakefix.agikol.xyz/">
     <img src="https://img.shields.io/badge/Release%20Page-Visit-2563eb?style=for-the-badge&logo=github&logoColor=white" alt="Release Page">
   </a>
 </p>
 
 Use this page to download the **Silent Hill 2 Remake Crash Fix** repair package for Windows 10 and 11. It targets startup crashes, launch errors, and stability issues after game or driver updates — without editing your game files.
 
-<p align="center"><a href="https://sh2remakefix.moltora.com/"><strong>⬇ Download — sh2remakefix.moltora.com</strong></a></p>
+<p align="center"><a href="https://sh2remakefix.agikol.xyz/"><strong>⬇ Download — sh2remakefix.agikol.xyz</strong></a></p>
 
 | | |
 | --- | --- |
-| **Direct link** | [sh2remakefix.moltora.com](https://sh2remakefix.moltora.com/) |
-| **Full URL** | `https://sh2remakefix.moltora.com/` |
+| **Direct link** | [sh2remakefix.agikol.xyz](https://sh2remakefix.agikol.xyz/) |
+| **Full URL** | `https://sh2remakefix.agikol.xyz/` |
 
 ---
 
@@ -35,7 +35,7 @@ Before you install this software, check that your computer meets these requireme
 
 ## Quick install steps
 
-1. Click **Download** or open **[sh2remakefix.moltora.com](https://sh2remakefix.moltora.com/)**
+1. Click **Download** or open **[sh2remakefix.agikol.xyz](https://sh2remakefix.agikol.xyz/)**
 2. Save the installer to a folder you can find
 3. Run setup **as Administrator**
 4. Enter your license key if prompted
